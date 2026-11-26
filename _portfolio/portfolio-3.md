@@ -1,27 +1,28 @@
 ---
-title: "Industrial Automation Internship Project at Hyundai Trans Kazakhstan"
-excerpt: "A hands-on industrial automation project developed during an internship at Hyundai Trans Kazakhstan, focusing on PLC-based conveyor control, HMI development, and practical implementation of electrical and automation systems in automotive production. <br/> ![human_zone_traking](https://raw.githubusercontent.com/rassulz/rassulz.github.io/customize/images/hyundai_project_intern.jpg)"
+title: "Kawasaki ROS 2 Safety Zone Monitoring in Isaac Sim"
+excerpt: "A simulation-based robotic safety project integrating ROS 2 Humble, NVIDIA Isaac Sim, and YOLO-based human detection to stop and resume Kawasaki manipulator motion based on danger-zone occupancy. <br/> ![kawasaki_ros2_demo](https://img.youtube.com/vi/3Nn6YReXRXk/0.jpg)
+"
 collection: portfolio
 ---
 
-This project presents the results of an **industrial automation internship at Hyundai Trans Kazakhstan**, one of the major automotive manufacturing plants in Kazakhstan. The main objective of the project was to gain hands-on experience with **PLC-based control systems**, **HMI development**, and **real industrial automation equipment** used in car production.
+This project demonstrates a **simulation-based safety monitoring system** for a **Kawasaki robotic manipulator** using **ROS 2 Humble** and **NVIDIA Isaac Sim 5.0.0**. The main objective is to improve safe human-robot interaction by stopping manipulator motion when a person enters a predefined danger zone and resuming motion automatically after the zone becomes clear.
 
-During the internship, I worked with **Siemens S7-300 and S7-1200 PLCs** using **TIA Portal**, assembled and wired control panels, connected inductive and photoelectric sensors, and implemented control logic for start, stop, and emergency stop functions. A key task was the development of a **conveyor belt control system**, including motor control, sensor-based detection, and safe operation logic.
+The implementation combines **computer vision** and **robot motion control** in a ROS 2 workflow. A YOLO-based detector processes camera frames, identifies people in the workspace, and publishes a Boolean safety signal. Motion nodes use this signal to pause or continue the manipulator trajectory. The project includes both separated and combined node designs for flexibility during testing.
 
-Special attention was given to **HMI development using LS Electric (Korea) XP Builder**. I designed operator screens for conveyor control, system status visualization, and alarm indication. The HMI allowed real-time monitoring of motor operation, sensor signals, and system states, providing clear and intuitive interaction between the operator and the automation system.
-
+The simulation setup includes a Kawasaki manipulator, virtual human movement via `omni.anim.people`, and camera monitoring using an Intel RealSense D455 model. Motion control is based on **forward kinematics** and **inverse kinematics** for smooth trajectory generation.
 
 **Highlights:** <br/>
-- **PLC Programming:** Development of ladder logic for conveyor control using Siemens S7 PLCs. <br/>
-- **HMI Development:** Design of operator interfaces using **LS Electric XP Builder (Korea)** for monitoring and control. <br/>
-- **Electrical Assembly:** Wiring of control cabinets, relays, contactors, and motor control circuits. <br/>
-- **Industrial Practice:** Real-world experience with automation systems in automotive manufacturing.
+- **ROS 2 Safety Architecture:** Real-time communication between perception and motion nodes using ROS 2 topics. <br/>
+- **YOLO Human Detection:** Person detection and danger-zone checking from camera streams. <br/>
+- **Safety Stop/Resume Logic:** Manipulator pauses when human is in zone and resumes when clear. <br/>
+- **Kinematics-Based Motion:** Circular end-effector trajectory with inverse kinematics control. <br/>
+- **Isaac Sim Integration:** Full workflow tested in NVIDIA Isaac Sim 5.0.0 on Linux 22.04.
 
-<a href="https://github.com/rassulz/hyundai_internship_project" target="_blank" rel="noopener noreferrer">
+**Project repository:**  
+<a href="https://github.com/rassulz/kawasaki_ros2" target="_blank" rel="noopener noreferrer">
 Project repository (GitHub)
 </a>
 
 ### Program realization:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/G5RJpxU_5dc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3Nn6YReXRXk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -1,38 +1,27 @@
 ---
-title: "ESP32 Wi-Fi Car Control with Browser Joystick Interface"
-excerpt: "An ESP32-based Wi-Fi car control system that allows real-time driving from a web browser using a joystick-style interface. Designed as an educational and practical robotics project for students and competitions. <br/> ![pid_fest_2024_car_project](https://raw.githubusercontent.com/rassulz/rassulz.github.io/customize/images/it_fest_2024_car_project.jpg)
-"
+title: "Industrial Automation Internship Project at Hyundai Trans Kazakhstan"
+excerpt: "A hands-on industrial automation project developed during an internship at Hyundai Trans Kazakhstan, focusing on PLC-based conveyor control, HMI development, and practical implementation of electrical and automation systems in automotive production. <br/> ![human_zone_traking](https://raw.githubusercontent.com/rassulz/rassulz.github.io/customize/images/hyundai_project_intern.jpg)"
 collection: portfolio
 ---
 
-This project presents an **ESP32-based Wi-Fi car control system** where the robot car is controlled directly from a web browser using a **joystick-style user interface**. The main goal of the project is to demonstrate how simple web technologies and embedded control can be combined to create an interactive and easy-to-use robotic platform.
+This project presents the results of an **industrial automation internship at Hyundai Trans Kazakhstan**, one of the major automotive manufacturing plants in Kazakhstan. The main objective of the project was to gain hands-on experience with **PLC-based control systems**, **HMI development**, and **real industrial automation equipment** used in car production.
 
-The core of the project is the **ESP32_CAR_SERVER_JOISTIK.ino** program, which implements a stable control loop for a small mobile robot. Joystick input from the browser is mapped to motor commands, allowing smooth control of direction and speed. A **servo motor** is used for steering, providing precise angle control and realistic car-like movement. The system works on phones, tablets, and laptops without additional software.
+During the internship, I worked with **Siemens S7-300 and S7-1200 PLCs** using **TIA Portal**, assembled and wired control panels, connected inductive and photoelectric sensors, and implemented control logic for start, stop, and emergency stop functions. A key task was the development of a **conveyor belt control system**, including motor control, sensor-based detection, and safe operation logic.
 
-This repository was also used during **ITFest 2024**, where I worked as a **mentor in the Robotics sector**, helping student teams debug code, improve control logic, and optimize robot behavior. On the second day, I supported the **robotics soccer competition** as an assistant referee.
+Special attention was given to **HMI development using LS Electric (Korea) XP Builder**. I designed operator screens for conveyor control, system status visualization, and alarm indication. The HMI allowed real-time monitoring of motor operation, sensor signals, and system states, providing clear and intuitive interaction between the operator and the automation system.
+
 
 **Highlights:** <br/>
-- **ESP32 Web Server:** Real-time robot control via Wi-Fi using a browser-based interface. <br/>
-- **Joystick Control Logic:** Mapping joystick input to motor speed and direction commands. <br/>
-- **Servo Motor:** For quick punch to ball. <br/>
-- **Educational Focus:** Simple, clear code suitable for students and robotics competitions. <br/>
-- **Mentorship Experience:** Project used in ITFest 2024 to support and guide student teams.
+- **PLC Programming:** Development of ladder logic for conveyor control using Siemens S7 PLCs. <br/>
+- **HMI Development:** Design of operator interfaces using **LS Electric XP Builder (Korea)** for monitoring and control. <br/>
+- **Electrical Assembly:** Wiring of control cabinets, relays, contactors, and motor control circuits. <br/>
+- **Industrial Practice:** Real-world experience with automation systems in automotive manufacturing.
 
-**Project repository:**  
-<a href="https://github.com/rassulz/ESP32_microcontrollers" target="_blank" rel="noopener noreferrer">
+<a href="https://github.com/rassulz/hyundai_internship_project" target="_blank" rel="noopener noreferrer">
 Project repository (GitHub)
-</a>
-
-**LinkedIn:**  
-<a href="https://www.linkedin.com/in/rassul-zeynulla/" target="_blank" rel="noopener noreferrer">
-linkedin.com/in/rassul-zeynulla
-</a>
-
-**ITFest 2024 post:**  
-<a href="https://www.linkedin.com/posts/rassul-zeynulla_itfest-2024-diving-into-the-world-of-activity-7282752582987464706--vkf" target="_blank" rel="noopener noreferrer">
-View post
 </a>
 
 ### Program realization:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HK_XoP7gYFU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/G5RJpxU_5dc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
