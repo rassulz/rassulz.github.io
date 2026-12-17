@@ -69,11 +69,7 @@ redirect_from:
 
 # 🎉 Activities and Achievements
 
-📄 **Accepted conference paper:** *“Distributed Control Framework of Multirobot System Using Automation and Control Applications”*, accepted to the **2026 IEEE 20th International Conference on Control and Automation (ICCA)**, Almaty, Kazakhstan. <a href="/research/">See publications</a>
-
 🎓 **Graduated with honors:** University Graduation Letter with honors from **Kazakh-British Technical University** (B.S. in Automation and Control).
-
-🌐 **Digital Bridge:** Staff engineer at the **QAZBOT** stand, presenting the **rock-paper-scissors humanoid robot** to visitors. <a href="/portfolio/portfolio-1/">See the project</a>
 
 ⚡ Won **2nd place** for the **best course project** among **40+ teams** from the entire 4th-year **Automation and Control** cohort at our university. <a href="https://rassulz.github.io/files/certificate_course_project_2nd.pdf"
 target="_blank" rel="noopener noreferrer">
@@ -94,9 +90,9 @@ Open 2025 certificate
 
 🟢 **Open Day Robotics KBTU:** **Guided** and **advised prospective students** on the Robotics and Automation program.
 
-🟢 **EDUFEST 2026:** I presented **student training projects** from **KBTU**, including **hands-on demonstrations** of robotic manipulators, drones, and mobile robots, highlighting practical robotics education and project-based learning.
-
 🟢 Certificate of recognition **L'Oreal Brandstorm** related to **Industry 4.0** and **smart technologies** in the manufacture. <a href="https://rassulz.github.io/files/Rassul_Zeinulla_loreal.pdf"
 target="_blank" rel="noopener noreferrer">
 Open certificate
 </a>
+
+🌐 **Digital Bridge:** Staff engineer at the **QAZBOT** stand, presenting the **legged and humanoid robots**.
