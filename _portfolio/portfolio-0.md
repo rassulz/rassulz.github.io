@@ -46,8 +46,6 @@ Every stage transition is controlled by PLC interlocks, keeping the conveyor, pa
 ### Project resources
 
 - <a href="https://github.com/rassulz/multirobot_painting_control_system" target="_blank" rel="noopener noreferrer">Source code and technical documentation (GitHub)</a>
-- <a href="https://github.com/rassulz/multirobot_painting_control_system/blob/main/docs/Diploma_Final.pdf" target="_blank" rel="noopener noreferrer">Full graduation thesis (PDF)</a>
-- <a href="https://github.com/rassulz/multirobot_painting_control_system/blob/main/docs/Diploma_presentation.pdf" target="_blank" rel="noopener noreferrer">Project presentation (PDF)</a>
 
 ### System demonstration
 
