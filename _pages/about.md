@@ -21,7 +21,7 @@ redirect_from:
 
 # 🏆 Selected Experience
 
-### 🦾 Robotics AI Engineer — **QAZBOT Technologies** · June 2026 – July 2026
+### 🦾 Robotics AI Engineer — **QAZBOT Technologies** · September 2026 – Present
 
 * **Rock-paper-scissors humanoid robot (AgiBot G2):** Built a custom hand-gesture dataset (**40k+ labelled crops**) and fine-tuned **EfficientNet-B0**, raising accuracy on real players from **0.86 to 0.99**.
 * **QORGAN security robot (AgiBot D1 Ultra-W):** **Nav2** navigation with **AprilTag** localization and **ultrasonic** obstacle sensing; person **detection, tracking and re-identification** on the robot's **NPU**.
