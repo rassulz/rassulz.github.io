@@ -1,6 +1,6 @@
 ---
 title: "Rock-Paper-Scissors Humanoid Robot: Custom Gesture Recognition"
-excerpt: "Computer vision for an AgiBot G2 humanoid that plays rock-paper-scissors with exhibition visitors: my own dataset from the robot's cameras and a gesture model I trained, raising accuracy on real players from 0.86 to 0.99 in real time on the robot's GPU. <br/> ![Rock-paper-scissors robot at the exhibition stand](https://img.youtube.com/vi/RYDDanHcr8Y/maxresdefault.jpg)
+excerpt: "Computer vision for an AgiBot G2 humanoid that plays rock-paper-scissors with exhibition visitors: my own dataset from the robot's cameras and a gesture model I trained. <br/> ![Rock-paper-scissors robot at the exhibition stand](https://img.youtube.com/vi/RYDDanHcr8Y/maxresdefault.jpg)
 "
 collection: portfolio
 ---

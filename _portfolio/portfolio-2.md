@@ -1,6 +1,6 @@
 ---
 title: "QORGAN Security Robot: Navigation and Computer Vision"
-excerpt: "Autonomous patrol and on-board person tracking for the QORGAN security robot, an AgiBot D1 Ultra-W wheeled-legged robot: Nav2 navigation with AprilTag localization to ±1 cm, and person detection, tracking and re-identification on the robot's own NPU. <br/> ![QORGAN security robot](/images/qorgan/qorgan_cover.jpg)
+excerpt: "Autonomous patrol and on-board person tracking for the QORGAN security robot, an AgiBot D1 Ultra-W wheeled-legged robot. <br/> ![QORGAN security robot](/images/qorgan/qorgan_cover.jpg)
 "
 collection: portfolio
 ---
