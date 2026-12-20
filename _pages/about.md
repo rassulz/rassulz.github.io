@@ -89,7 +89,7 @@ target="_blank" rel="noopener noreferrer">
 Open 2025 certificate
 </a>
 
-🌿 Contributed to the setup and operation of the **Arcobo** company’s stand at **Kazakhstan Machinery Fair 2026 (Astana, April 1–3)**. Demonstrated the Astorino Kawasaki platform through motion replication, simple trajectory tasks, and pick-and-place operations, along with SimBox HIL simulation for safe programming and testing.
+🌿 **Kazakhstan Machinery Fair 2026 (Astana):** Helped run the **Arcobo** stand, demonstrating the **Kawasaki Astorino** robot and **SimBox HIL** simulation.
 
 🟢 **Open Day Robotics KBTU:** **Guided** and **advised prospective students** on the Robotics and Automation program.
 
