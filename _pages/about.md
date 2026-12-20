@@ -23,8 +23,8 @@ redirect_from:
 
 ### 🦾 Robotics AI Engineer — **QAZBOT Technologies** · June 2026 – July 2026
 
-* **Rock-paper-scissors humanoid robot (AgiBot G2):** Built a custom hand-gesture dataset (**40k+ labelled crops**) and fine-tuned **EfficientNet-B0**, raising accuracy on real players from **0.86 to 0.99**; runs in real time on the robot's GPU with **TensorRT**. [Project page](/portfolio/portfolio-1/)
-* **QORGAN security robot (AgiBot D1 Ultra-W):** **Nav2** navigation with **AprilTag** localization and **ultrasonic** obstacle sensing; person **detection, tracking and re-identification** on the robot's **NPU** at **15 FPS** (59 ms per frame). [Project page](/portfolio/portfolio-2/)
+* **Rock-paper-scissors humanoid robot (AgiBot G2):** Built a custom hand-gesture dataset (**40k+ labelled crops**) and fine-tuned **EfficientNet-B0**, raising accuracy on real players from **0.86 to 0.99**.
+* **QORGAN security robot (AgiBot D1 Ultra-W):** **Nav2** navigation with **AprilTag** localization and **ultrasonic** obstacle sensing; person **detection, tracking and re-identification** on the robot's **NPU**.
 
 ---
 
@@ -69,7 +69,10 @@ redirect_from:
 
 # 🎉 Activities and Achievements
 
-🎓 **Graduated with honors:** University Graduation Letter with honors from **Kazakh-British Technical University** (B.S. in Automation and Control).
+🎓 **Graduated with honors:** University Graduation Letter with honors from **Kazakh-British Technical University** (B.S. in Automation and Control). <a href="https://rassulz.github.io/files/kbtu_graduation_letter.pdf"
+target="_blank" rel="noopener noreferrer">
+Open letter
+</a>
 
 ⚡ Won **2nd place** for the **best course project** among **40+ teams** from the entire 4th-year **Automation and Control** cohort at our university. <a href="https://rassulz.github.io/files/certificate_course_project_2nd.pdf"
 target="_blank" rel="noopener noreferrer">
